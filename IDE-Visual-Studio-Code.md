@@ -22,6 +22,6 @@ Tuts: <https://www.typescriptlang.org/docs/handbook/ts-in-5.html>
    * it makes TypeScript in to JavaScript
    * We don't have to write JavaScript
       * the world has become a better place
-   *To install:
+   * To install tsc:
       * get npm
       * then run "npm install -g typescript"
